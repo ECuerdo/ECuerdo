@@ -1,85 +1,71 @@
-<!-- Animated Wave Header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=ECuerdo&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Minecraft%20Server%20Developer&descAlignY=62&descSize=18" alt="Header Banner" />
-
-  <!-- Animated Typing SVG -->
+  <!-- Terminal Prompt Header -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Building+Web+Apps+%26+Minecraft+Servers+%E2%9A%A1;PHINMA+University+of+Pangasinan+%F0%9F%8E%93;Ask+me+anything+about+IT!+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=ecuerdo@github:~$+./whoami.sh;Web+Developer+%7C+Minecraft+Server+Developer;PHINMA+University+of+Pangasinan+%7C+IT" alt="Terminal Header" />
   </a>
 
-  <!-- Badges & Profile Views -->
+  <!-- Minimalist Status Bar -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=ECuerdo&label=Profile%20Views&color=1f6feb&style=for-the-badge" alt="Profile Views" />
-    <img src="https://img.shields.io/badge/Pronouns-He%2FHim-58A6FF?style=for-the-badge" alt="Pronouns" />
-    <img src="https://img.shields.io/badge/University-PHINMA%20UPang-2EA043?style=for-the-badge" alt="PHINMA UPang" />
+    <img src="https://komarev.com/ghpvc/?username=ECuerdo&label=VIEWS&color=0d1117&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/ROLE-Web%20%26%20Server%20Dev-1f6feb?style=flat-square" alt="Role" />
+    <img src="https://img.shields.io/badge/SCHOOL-PHINMA%20UPang-238636?style=flat-square" alt="University" />
+    <img src="https://img.shields.io/badge/PRONOUNS-He%2FHim-30363d?style=flat-square" alt="Pronouns" />
   </p>
 </div>
 
 ---
 
-### ⚡ About Me
+### `>_` System Profile
 
-```ts
-const ECuerdo = {
-  pronouns: "He" | "Him",
-  education: "PHINMA University of Pangasinan",
-  currentFocus: ["Web Development", "Full-Stack Projects"],
-  sideQuest: "Minecraft Server Developer (Plugins, Configs & Optimization)",
-  askMeAbout: ["Web Dev", "IT", "Minecraft Servers", "Tech"],
-  status: "Always learning and building cool stuff 🚀"
-};
+```bash
+ecuerdo@dev-machine:~$ neofetch --profile
+
+  User        : ECuerdo (He/Him)
+  Institution : PHINMA University of Pangasinan
+  Primary     : Web Development (Frontend & Backend)
+  Specialty   : Minecraft Server Development (Plugins, Configs, Optimization)
+  Topics      : Web Dev, IT Infrastructure, Server Administration
+  Status      : [ONLINE] Building web apps & optimizing game servers
 ```
 
 ---
 
-### 🛠️ Tech Stack & Arsenal
+### `>_` Tech Stack & Environment
 
-<div align="center">
-  <p><b>Web Development & Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,php,mysql,tailwind" alt="Web Stack" />
-  
-  <p><br><b>Minecraft Dev & Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=java,linux,git,github,vscode,idea,docker" alt="Tools Stack" />
-</div>
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4) |
+| **Backend & DB** | ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933) ![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=777BB4) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1) |
+| **Minecraft Dev** | ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) |
+| **Dev Tools** | ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=ffffff) ![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-0d1117?style=flat-square&logo=intellijidea&logoColor=ffffff) |
 
 ---
 
-### 🎮 Live Discord Status
+### `>_` Live Presence
 
 <div align="center">
   <a href="https://discord.com/users/765366739202342933">
-    <img src="https://lanyard.cnrad.dev/api/765366739202342933?theme=dark&bg=0d1117&borderRadius=12px&idleMessage=Probably%20coding%20or%20configuring%20a%20server..." alt="Discord Presence" />
+    <img src="https://lanyard.cnrad.dev/api/765366739202342933?theme=dark&bg=0d1117&borderRadius=8px&idleMessage=Idle%20%7C%20Probably%20coding%20or%20configuring%20a%20server..." alt="Discord Presence" />
   </a>
 </div>
 
 ---
 
-### 🏆 GitHub Trophies
+### `>_` GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ECuerdo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ECuerdo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ECuerdo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ECuerdo&show_icons=true&theme=github_dark&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ECuerdo&layout=compact&theme=github_dark&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ECuerdo&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=ECuerdo&theme=github-dark-blue&background=0D1117&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
 </div>
 
 <br>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ECuerdo&theme=tokyo-night&bg_color=0d1117&hide_border=true&area=true" alt="Activity Graph" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ECuerdo&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&hide_border=false&border_color=30363d" alt="Activity Graph" />
 </div>
-
-<!-- Animated Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" alt="Footer Banner" />
