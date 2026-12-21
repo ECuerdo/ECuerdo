@@ -41,12 +41,25 @@ ecuerdo@dev-machine:~$ neofetch --profile
 
 ---
 
-### `>_` Live Presence
+### `>_` Live Presence & Services
 
 <div align="center">
+  <!-- Live Portfolio Uptime Badge -->
+  <a href="https://eulysis-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/website?url=https%3A%2F%2Feulysis-portfolio.vercel.app%2F&up_message=ONLINE&down_message=OFFLINE&up_color=238636&down_color=da3633&style=flat-square&logo=vercel&label=PORTFOLIO" alt="Portfolio Status" />
+  </a>
+
+  <br><br>
+
+  <!-- Discord Live Presence -->
   <a href="https://discord.com/users/765366739202342933">
     <img src="https://lanyard.cnrad.dev/api/765366739202342933?theme=dark&bg=0d1117&borderRadius=8px&idleMessage=Idle%20%7C%20Probably%20coding%20or%20configuring%20a%20server..." alt="Discord Presence" />
   </a>
+
+  <br><br>
+
+  <!-- Minecraft Server Live Status -->
+  <img src="https://api.mcstatus.io/v2/widget/java/play.ham5teak.net" alt="Minecraft Server Status" />
 </div>
 
 ---
